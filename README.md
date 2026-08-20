@@ -1,20 +1,69 @@
-Hello, I'm Sahil
+# Hello, I'm Sahil 👋
 
-A-level student studying computer science, Maths, Psychology with a strong interest in cybersecurity, cloud infastructure and Automotive technologies
+I'm an A-level student studying **Computer Science, Mathematics and Psychology**, with a strong interest in **cybersecurity, software development, networking and automotive technology**.
 
-Current projects: 
-Drift Game NEA= I'm building a drift game for my a level computer science and I am using unity, blender and visualstudios
-Cybersecurity home lab= building a home lab enviroment to develop practical cybersecurity skills.
-TryHackMe= completing hands-on cybersecurity challanges to improve my knowledge of networking, linux, web security 
+I'm particularly interested in how technology can be used to solve real-world problems and I'm currently developing my programming and cybersecurity skills through practical projects and independent study.
 
-Skills:
-C#
-Unity
-Python (Learning)
-Linux (Learning)
-Networking Fundamentals
+## 🔨 Current Projects
 
-Goals:
-Study computer science at university 
-build a SOC lab 
-Develop real cybersecurity projects
+### 🚗 Drift Game | C# & Unity
+My A-level Computer Science NEA, developing a driving game using **C# and Unity**.
+
+I'm using the project to develop my understanding of:
+- Object-oriented programming
+- Game systems and logic
+- Debugging and testing
+- Software development
+
+### 🔐 Cybersecurity Learning
+Developing practical cybersecurity knowledge through **TryHackMe**, independent study and networking fundamentals.
+
+Areas I'm currently exploring:
+- Networking
+- Linux
+- Web security
+- Cybersecurity fundamentals
+
+### 🛡️ Cybersecurity Log Analyser
+Currently developing a **C# cybersecurity log analyser** to practise programming while exploring how authentication logs can be analysed for suspicious activity.
+
+## 💻 Skills
+
+**Programming**
+- C#
+- Python *(learning)*
+
+**Cybersecurity & Computing**
+- Networking fundamentals
+- Cybersecurity fundamentals
+- Linux *(learning)*
+
+**Tools**
+- Unity
+- GitHub
+- Visual Studio Code
+- Wireshark
+
+## 📚 Independent Learning
+
+- CS50: Introduction to Cybersecurity – Harvard University
+- TryHackMe practical cybersecurity labs
+- Amazon Cybersecurity Insight – Springpod
+- Independent research into cybersecurity and cyber attacks
+
+## 🎯 Goals
+
+- Study Computer Science at university
+- Develop strong foundations in cybersecurity and software development
+- Build practical cybersecurity projects
+- Develop a home cybersecurity lab
+- Gain experience in the technology industry
+
+## 🏆 Beyond Technology
+
+- Captain of my college debate team
+- Duke of Edinburgh's Gold Award
+- Charity Committee
+- Working with a charity fundraising project targeting £10,000
+- Karate → MMA
+- Table tennis
